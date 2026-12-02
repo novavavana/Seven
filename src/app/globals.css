@@ -1,0 +1,140 @@
+@import "tailwindcss";
+
+:root {
+  --navy-950: #05070f;
+  --navy-900: #070a15;
+  --navy-800: #0e1426;
+  --navy-700: #182036;
+  --navy-600: #26314f;
+
+  --brand: #0d2565;
+  --brand-hi: #1b3a8f;
+  --brand-bright: #1d57fe;
+  --brand-sky: #5575c9;
+  --brand-ice: #cfe0ff;
+  --brand-tint: #e1e7f6;
+  --brand-soft: #eff2fa;
+
+  --amber-600: #a86a00;
+  --amber-500: #d9930d;
+  --amber-100: #fff1d6;
+  --amber-ink: #6e4600;
+
+  --red-600: #b3261e;
+  --red-500: #d8453b;
+  --red-100: #fde7e4;
+
+  --ink: #0e1a2c;
+  --muted: #566680;
+  --faint: #8794a8;
+  --line: #e2e8f0;
+  --bg: #f3f6fa;
+  --card: #ffffff;
+  --chip-bg: #eef2f7;
+  --callout-bg: #eef3f9;
+  --callout-ink: #182036;
+  --track: #d9e2ee;
+  --field-line: #d5dde8;
+
+  --radius: 16px;
+  --radius-sm: 10px;
+  --shadow-card: 0 1px 2px rgba(10, 26, 51, 0.05), 0 6px 20px rgba(10, 26, 51, 0.06);
+  --shadow-lg: 0 20px 50px rgba(7, 20, 40, 0.28);
+}
+
+@theme inline {
+  --color-navy-950: var(--navy-950);
+  --color-navy-900: var(--navy-900);
+  --color-navy-800: var(--navy-800);
+  --color-navy-700: var(--navy-700);
+  --color-brand: var(--brand);
+  --color-brand-hi: var(--brand-hi);
+  --color-brand-bright: var(--brand-bright);
+  --color-brand-sky: var(--brand-sky);
+  --color-brand-tint: var(--brand-tint);
+  --color-brand-soft: var(--brand-soft);
+  --color-amber: var(--amber-500);
+  --color-amber-600: var(--amber-600);
+  --color-amber-100: var(--amber-100);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-line: var(--line);
+  --color-bg: var(--bg);
+  --color-card: var(--card);
+
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg);
+  color: var(--ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .seven-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: var(--brand);
+  color: #ffffff;
+}
+
+:focus-visible {
+  outline: 3px solid rgba(13, 37, 101, 0.4);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Official SEVEN Demo card treatments */
+.seven-card-black {
+  color: #e9c766;
+  background: radial-gradient(80% 60% at 85% 0%, rgba(212, 175, 55, 0.22), rgba(212, 175, 55, 0) 60%),
+    linear-gradient(135deg, #0b0b0b 0%, #000000 45%, #0d0d0d 100%);
+  box-shadow: 0 24px 44px -16px rgba(0, 0, 0, 0.72), 0 0 0 1px #d4af37, inset 0 0 0 4px #000000,
+    inset 0 0 0 5px rgba(212, 175, 55, 0.42);
+}
+
+.seven-card-gold {
+  color: #2a1d03;
+  background: linear-gradient(
+    125deg,
+    #8a6a12 0%,
+    #e8c75a 18%,
+    #fbedb0 34%,
+    #d4af37 52%,
+    #b38b1f 70%,
+    #f2d675 88%,
+    #8a6a12 100%
+  );
+  box-shadow: 0 24px 44px -16px rgba(150, 110, 10, 0.55), 0 0 0 1px #f9e7a6,
+    inset 0 0 0 4px rgba(122, 88, 8, 0.32), inset 0 0 0 5px rgba(255, 244, 196, 0.68);
+}
+
+.seven-hero-card {
+  background: radial-gradient(130% 120% at 100% 0%, #3a66ff 0%, rgba(29, 87, 254, 0) 52%),
+    radial-gradient(90% 80% at 0% 110%, rgba(77, 125, 255, 0.28), transparent 60%),
+    linear-gradient(165deg, #0e1a4a 0%, #070a15 78%);
+  box-shadow: 0 24px 44px -18px rgba(13, 37, 101, 0.48);
+}
