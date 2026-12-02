@@ -195,16 +195,16 @@ export function WaitlistSection() {
         role={fb.kind === "error" ? "alert" : "status"}
         className={`flex items-start gap-3 rounded-[12px] border px-4 py-3 text-[13.5px] leading-[1.55] ${
           fb.kind === "success"
-            ? "border-[#5575C9] bg-[#EFF2FA] text-[#0D2565]"
+            ? "border-[#5575C9] bg-[#EFF2FA] text-[#0E1426]"
             : fb.kind === "duplicate" || fb.kind === "unconfigured"
               ? "border-[#D5DDE8] bg-[#F3F6FA] text-[#0E1A2C]"
               : "border-[#D8453B]/40 bg-[#FDE7E4] text-[#7A1710]"
         }`}
       >
         {fb.kind === "success" ? (
-          <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#0D2565]" />
+          <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#0E1426]" />
         ) : fb.kind === "duplicate" || fb.kind === "unconfigured" ? (
-          <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#0D2565]" />
+          <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#0E1426]" />
         ) : (
           <AlertCircle className="mt-0.5 h-4 w-4 shrink-0 text-[#B3261E]" />
         )}
@@ -233,7 +233,7 @@ export function WaitlistSection() {
     <section
       id="waitlist"
       aria-labelledby="waitlist-heading"
-      className="bg-[linear-gradient(170deg,#0E1A4A_0%,#070A15_100%)] text-white"
+      className="bg-[linear-gradient(160deg,#0E1426_0%,#070A15_100%)] text-white"
     >
       <div className="mx-auto max-w-[1140px] px-4 py-16 sm:px-6 sm:py-22 lg:px-8 lg:py-24">
         <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-12 lg:gap-10">
@@ -291,7 +291,7 @@ export function WaitlistSection() {
                     onClick={() => setActiveTab("waitlist")}
                     className={`rounded-[9px] px-3 py-1.5 text-[12.5px] font-bold transition-all ${
                       activeTab === "waitlist"
-                        ? "bg-white text-[#0D2565] shadow-xs"
+                        ? "bg-white text-[#0E1426] shadow-xs"
                         : "text-[#566680] hover:text-[#0E1A2C]"
                     }`}
                   >
@@ -304,7 +304,7 @@ export function WaitlistSection() {
                     onClick={() => setActiveTab("partnership")}
                     className={`rounded-[9px] px-3 py-1.5 text-[12.5px] font-bold transition-all ${
                       activeTab === "partnership"
-                        ? "bg-white text-[#0D2565] shadow-xs"
+                        ? "bg-white text-[#0E1426] shadow-xs"
                         : "text-[#566680] hover:text-[#0E1A2C]"
                     }`}
                   >
@@ -336,7 +336,7 @@ export function WaitlistSection() {
                         htmlFor="waitlist-fullname"
                         className="block text-[13px] font-bold text-[#0E1A2C]"
                       >
-                        Full name <span className="text-[#0D2565]">*</span>
+                        Full name <span className="text-[#0E1426]">*</span>
                       </label>
                       <input
                         id="waitlist-fullname"
@@ -346,7 +346,7 @@ export function WaitlistSection() {
                           waitlistForm.formState.errors.fullName
                         )}
                         {...waitlistForm.register("fullName")}
-                        className="mt-1.5 h-11 w-full rounded-[11px] border-[1.5px] border-[#D5DDE8] bg-white px-3.5 text-[14.5px] text-[#0E1A2C] focus:border-[#0D2565] focus:outline-none"
+                        className="mt-1.5 h-11 w-full rounded-[11px] border-[1.5px] border-[#D5DDE8] bg-white px-3.5 text-[14.5px] text-[#0E1A2C] focus:border-[#0E1426] focus:outline-none"
                         placeholder="Amara Johnson"
                       />
                       {waitlistForm.formState.errors.fullName && (
@@ -365,7 +365,7 @@ export function WaitlistSection() {
                         htmlFor="waitlist-email"
                         className="block text-[13px] font-bold text-[#0E1A2C]"
                       >
-                        Email address <span className="text-[#0D2565]">*</span>
+                        Email address <span className="text-[#0E1426]">*</span>
                       </label>
                       <input
                         id="waitlist-email"
@@ -375,7 +375,7 @@ export function WaitlistSection() {
                           waitlistForm.formState.errors.email
                         )}
                         {...waitlistForm.register("email")}
-                        className="mt-1.5 h-11 w-full rounded-[11px] border-[1.5px] border-[#D5DDE8] bg-white px-3.5 text-[14.5px] text-[#0E1A2C] focus:border-[#0D2565] focus:outline-none"
+                        className="mt-1.5 h-11 w-full rounded-[11px] border-[1.5px] border-[#D5DDE8] bg-white px-3.5 text-[14.5px] text-[#0E1A2C] focus:border-[#0E1426] focus:outline-none"
                         placeholder="you@example.com"
                       />
                       {waitlistForm.formState.errors.email && (
@@ -407,7 +407,7 @@ export function WaitlistSection() {
                           waitlistForm.formState.errors.phone
                         )}
                         {...waitlistForm.register("phone")}
-                        className="mt-1.5 h-11 w-full rounded-[11px] border-[1.5px] border-[#D5DDE8] bg-white px-3.5 text-[14.5px] text-[#0E1A2C] focus:border-[#0D2565] focus:outline-none"
+                        className="mt-1.5 h-11 w-full rounded-[11px] border-[1.5px] border-[#D5DDE8] bg-white px-3.5 text-[14.5px] text-[#0E1A2C] focus:border-[#0E1426] focus:outline-none"
                         placeholder="+234 ..."
                       />
                       {waitlistForm.formState.errors.phone && (
@@ -434,7 +434,7 @@ export function WaitlistSection() {
                       <select
                         id="waitlist-interest"
                         {...waitlistForm.register("interestArea")}
-                        className="mt-1.5 h-11 w-full rounded-[11px] border-[1.5px] border-[#D5DDE8] bg-white px-3.5 text-[14.5px] text-[#0E1A2C] focus:border-[#0D2565] focus:outline-none"
+                        className="mt-1.5 h-11 w-full rounded-[11px] border-[1.5px] border-[#D5DDE8] bg-white px-3.5 text-[14.5px] text-[#0E1A2C] focus:border-[#0E1426] focus:outline-none"
                       >
                         <option value="">Select an area (optional)</option>
                         {WAITLIST_INTEREST_OPTIONS.map((option) => (
@@ -451,20 +451,20 @@ export function WaitlistSection() {
                       <input
                         type="checkbox"
                         {...waitlistForm.register("consent")}
-                        className="mt-0.5 h-4 w-4 accent-[#0D2565]"
+                        className="mt-0.5 h-4 w-4 accent-[#0E1426]"
                       />
                       <span>
                         I agree to receive updates about SEVEN and accept the{" "}
                         <Link
                           href="/privacy"
-                          className="font-semibold text-[#0D2565] underline underline-offset-2"
+                          className="font-semibold text-[#0E1426] underline underline-offset-2"
                         >
                           Privacy Policy
                         </Link>{" "}
                         and{" "}
                         <Link
                           href="/terms"
-                          className="font-semibold text-[#0D2565] underline underline-offset-2"
+                          className="font-semibold text-[#0E1426] underline underline-offset-2"
                         >
                           Terms and Conditions
                         </Link>
@@ -486,7 +486,7 @@ export function WaitlistSection() {
                   <button
                     type="submit"
                     disabled={waitlistForm.formState.isSubmitting}
-                    className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-[14px] bg-[#0D2565] px-6 text-[14.5px] font-bold text-white shadow-[0_8px_20px_-8px_rgba(13,37,101,0.7)] transition-colors hover:bg-[#1B3A8F] disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
+                    className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-[14px] bg-[#0E1426] px-6 text-[14.5px] font-bold text-white shadow-[0_8px_20px_-8px_rgba(13,37,101,0.7)] transition-colors hover:bg-[#182036] disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
                   >
                     <span>
                       {waitlistForm.formState.isSubmitting
@@ -520,13 +520,13 @@ export function WaitlistSection() {
                         className="block text-[13px] font-bold text-[#0E1A2C]"
                       >
                         Organisation name{" "}
-                        <span className="text-[#0D2565]">*</span>
+                        <span className="text-[#0E1426]">*</span>
                       </label>
                       <input
                         id="partner-org"
                         type="text"
                         {...partnerForm.register("organisationName")}
-                        className="mt-1.5 h-11 w-full rounded-[11px] border-[1.5px] border-[#D5DDE8] bg-white px-3.5 text-[14.5px] text-[#0E1A2C] focus:border-[#0D2565] focus:outline-none"
+                        className="mt-1.5 h-11 w-full rounded-[11px] border-[1.5px] border-[#D5DDE8] bg-white px-3.5 text-[14.5px] text-[#0E1A2C] focus:border-[#0E1426] focus:outline-none"
                         placeholder="Meridian Securities Ltd"
                       />
                       {partnerForm.formState.errors.organisationName && (
@@ -548,13 +548,13 @@ export function WaitlistSection() {
                         htmlFor="partner-contact"
                         className="block text-[13px] font-bold text-[#0E1A2C]"
                       >
-                        Contact name <span className="text-[#0D2565]">*</span>
+                        Contact name <span className="text-[#0E1426]">*</span>
                       </label>
                       <input
                         id="partner-contact"
                         type="text"
                         {...partnerForm.register("contactName")}
-                        className="mt-1.5 h-11 w-full rounded-[11px] border-[1.5px] border-[#D5DDE8] bg-white px-3.5 text-[14.5px] text-[#0E1A2C] focus:border-[#0D2565] focus:outline-none"
+                        className="mt-1.5 h-11 w-full rounded-[11px] border-[1.5px] border-[#D5DDE8] bg-white px-3.5 text-[14.5px] text-[#0E1A2C] focus:border-[#0E1426] focus:outline-none"
                         placeholder="Full name"
                       />
                       {partnerForm.formState.errors.contactName && (
@@ -570,13 +570,13 @@ export function WaitlistSection() {
                         className="block text-[13px] font-bold text-[#0E1A2C]"
                       >
                         Business email{" "}
-                        <span className="text-[#0D2565]">*</span>
+                        <span className="text-[#0E1426]">*</span>
                       </label>
                       <input
                         id="partner-email"
                         type="email"
                         {...partnerForm.register("businessEmail")}
-                        className="mt-1.5 h-11 w-full rounded-[11px] border-[1.5px] border-[#D5DDE8] bg-white px-3.5 text-[14.5px] text-[#0E1A2C] focus:border-[#0D2565] focus:outline-none"
+                        className="mt-1.5 h-11 w-full rounded-[11px] border-[1.5px] border-[#D5DDE8] bg-white px-3.5 text-[14.5px] text-[#0E1A2C] focus:border-[#0E1426] focus:outline-none"
                         placeholder="name@organisation.com"
                       />
                       {partnerForm.formState.errors.businessEmail && (
@@ -592,12 +592,12 @@ export function WaitlistSection() {
                         className="block text-[13px] font-bold text-[#0E1A2C]"
                       >
                         Partnership category{" "}
-                        <span className="text-[#0D2565]">*</span>
+                        <span className="text-[#0E1426]">*</span>
                       </label>
                       <select
                         id="partner-category"
                         {...partnerForm.register("category")}
-                        className="mt-1.5 h-11 w-full rounded-[11px] border-[1.5px] border-[#D5DDE8] bg-white px-3.5 text-[14.5px] text-[#0E1A2C] focus:border-[#0D2565] focus:outline-none"
+                        className="mt-1.5 h-11 w-full rounded-[11px] border-[1.5px] border-[#D5DDE8] bg-white px-3.5 text-[14.5px] text-[#0E1A2C] focus:border-[#0E1426] focus:outline-none"
                       >
                         <option value="">Select a category</option>
                         {PARTNERSHIP_CATEGORY_OPTIONS.map((option) => (
@@ -619,13 +619,13 @@ export function WaitlistSection() {
                       htmlFor="partner-message"
                       className="block text-[13px] font-bold text-[#0E1A2C]"
                     >
-                      Message <span className="text-[#0D2565]">*</span>
+                      Message <span className="text-[#0E1426]">*</span>
                     </label>
                     <textarea
                       id="partner-message"
                       rows={3}
                       {...partnerForm.register("message")}
-                      className="mt-1.5 w-full rounded-[11px] border-[1.5px] border-[#D5DDE8] bg-white p-3.5 text-[14.5px] text-[#0E1A2C] focus:border-[#0D2565] focus:outline-none"
+                      className="mt-1.5 w-full rounded-[11px] border-[1.5px] border-[#D5DDE8] bg-white p-3.5 text-[14.5px] text-[#0E1A2C] focus:border-[#0E1426] focus:outline-none"
                       placeholder="Share how your institution would like to explore partnering with SEVEN."
                     />
                     {partnerForm.formState.errors.message && (
@@ -640,14 +640,14 @@ export function WaitlistSection() {
                       <input
                         type="checkbox"
                         {...partnerForm.register("consent")}
-                        className="mt-0.5 h-4 w-4 accent-[#0D2565]"
+                        className="mt-0.5 h-4 w-4 accent-[#0E1426]"
                       />
                       <span>
                         I agree to SEVEN processing this enquiry in accordance
                         with the{" "}
                         <Link
                           href="/privacy"
-                          className="font-semibold text-[#0D2565] underline underline-offset-2"
+                          className="font-semibold text-[#0E1426] underline underline-offset-2"
                         >
                           Privacy Policy
                         </Link>
@@ -666,7 +666,7 @@ export function WaitlistSection() {
                   <button
                     type="submit"
                     disabled={partnerForm.formState.isSubmitting}
-                    className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-[14px] bg-[#0D2565] px-6 text-[14.5px] font-bold text-white shadow-[0_8px_20px_-8px_rgba(13,37,101,0.7)] transition-colors hover:bg-[#1B3A8F] disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
+                    className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-[14px] bg-[#0E1426] px-6 text-[14.5px] font-bold text-white shadow-[0_8px_20px_-8px_rgba(13,37,101,0.7)] transition-colors hover:bg-[#182036] disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
                   >
                     <span>
                       {partnerForm.formState.isSubmitting

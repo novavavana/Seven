@@ -71,7 +71,7 @@ export function Navigation() {
               <Link
                 key={item.href}
                 href={`/${item.href}`}
-                className="text-[14px] font-semibold text-[#566680] transition-colors duration-150 hover:text-[#0D2565]"
+                className="text-[14px] font-semibold text-[#566680] transition-colors duration-150 hover:text-[#0E1426]"
               >
                 {item.label}
               </Link>
@@ -89,7 +89,7 @@ export function Navigation() {
             </button>
             <Link
               href="/#waitlist"
-              className="inline-flex h-[40px] items-center justify-center gap-1.5 rounded-[12px] bg-[#0D2565] px-4 text-[13.5px] font-semibold text-white shadow-[0_8px_18px_-8px_rgba(13,37,101,0.65)] transition-colors hover:bg-[#1B3A8F]"
+              className="inline-flex h-[40px] items-center justify-center gap-1.5 rounded-[12px] bg-[#0E1426] px-4 text-[13.5px] font-semibold text-white shadow-[0_8px_18px_-8px_rgba(13,37,101,0.65)] transition-colors hover:bg-[#182036]"
             >
               <span>Get Started</span>
               <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -172,7 +172,7 @@ export function Navigation() {
                         <Link
                           href={`/${item.href}`}
                           onClick={() => setMobileOpen(false)}
-                          className="flex items-center justify-between rounded-[12px] px-3.5 py-3 text-[15px] font-semibold text-[#0E1A2C] transition-colors hover:bg-[#EFF2FA] hover:text-[#0D2565]"
+                          className="flex items-center justify-between rounded-[12px] px-3.5 py-3 text-[15px] font-semibold text-[#0E1A2C] transition-colors hover:bg-[#EFF2FA] hover:text-[#0E1426]"
                         >
                           <span>{item.label}</span>
                           <ArrowRight
@@ -200,7 +200,7 @@ export function Navigation() {
                 <Link
                   href="/#waitlist"
                   onClick={() => setMobileOpen(false)}
-                  className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-[12px] bg-[#0D2565] px-4 text-[14px] font-bold text-white shadow-[0_8px_18px_-8px_rgba(13,37,101,0.65)] transition-colors hover:bg-[#1B3A8F]"
+                  className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-[12px] bg-[#0E1426] px-4 text-[14px] font-bold text-white shadow-[0_8px_18px_-8px_rgba(13,37,101,0.65)] transition-colors hover:bg-[#182036]"
                 >
                   <span>Get Started</span>
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -234,7 +234,7 @@ export function Navigation() {
               onClick={(e) => e.stopPropagation()}
             >
               <div className="flex items-start justify-between gap-4">
-                <div className="inline-flex h-10 w-10 items-center justify-center rounded-[12px] bg-[#EFF2FA] text-[#0D2565]">
+                <div className="inline-flex h-10 w-10 items-center justify-center rounded-[12px] bg-[#EFF2FA] text-[#0E1426]">
                   <Info className="h-5 w-5" aria-hidden="true" />
                 </div>
                 <button
@@ -270,7 +270,7 @@ export function Navigation() {
                 <Link
                   href="/#waitlist"
                   onClick={() => setSignInNoticeOpen(false)}
-                  className="inline-flex h-10 items-center justify-center gap-1.5 rounded-[12px] bg-[#0D2565] px-4 text-[13.5px] font-semibold text-white hover:bg-[#1B3A8F]"
+                  className="inline-flex h-10 items-center justify-center gap-1.5 rounded-[12px] bg-[#0E1426] px-4 text-[13.5px] font-semibold text-white hover:bg-[#182036]"
                 >
                   <span>Join the Waitlist</span>
                   <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />

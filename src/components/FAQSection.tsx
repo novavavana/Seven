@@ -24,7 +24,7 @@ export function FAQSection() {
       <div className="mx-auto max-w-[1140px] px-4 py-16 sm:px-6 sm:py-22 lg:px-8 lg:py-24">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
           <EditorialReveal className="lg:col-span-4">
-            <span className="inline-flex items-center rounded-full bg-[#E1E7F6] px-3 py-1 text-[11.5px] font-bold tracking-[0.08em] text-[#0D2565] uppercase">
+            <span className="inline-flex items-center rounded-full bg-[#E1E7F6] px-3 py-1 text-[11.5px] font-bold tracking-[0.08em] text-[#0E1426] uppercase">
               FAQs
             </span>
             <h2
@@ -67,7 +67,7 @@ export function FAQSection() {
                           aria-hidden="true"
                           className={`inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-[10px] transition-colors ${
                             isOpen
-                              ? "bg-[#0D2565] text-white"
+                              ? "bg-[#0E1426] text-white"
                               : "bg-[#EEF2F7] text-[#566680]"
                           }`}
                         >

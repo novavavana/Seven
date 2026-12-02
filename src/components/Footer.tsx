@@ -13,7 +13,7 @@ export function Footer() {
               <SevenLogo variant="light" subtitle="Your Wealth. Your Way." />
             </Link>
             <p className="mt-4 max-w-[40ch] text-[14px] leading-[1.68] text-[#A3B0C7]">
-              SEVEN is developing a portfolio-backed NGN revolving credit
+              SEVEN is developing a portfolio-backed revolving credit
               facility and card designed to help eligible investors access
               credit against qualifying holdings without selling them.
             </p>

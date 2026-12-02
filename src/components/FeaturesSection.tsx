@@ -21,15 +21,15 @@ const HOLDINGS_PREVIEW = [
     name: "Treasury & Fixed Income",
     type: "Fixed Income",
     status: "Eligible",
-    color: "#0D2565",
-    badgeClass: "bg-[#E1E7F6] text-[#0D2565]",
+    color: "#0E1426",
+    badgeClass: "bg-[#E1E7F6] text-[#0E1426]",
   },
   {
     name: "Listed Equities Basket",
     type: "Equities",
     status: "Assessed",
     color: "#5575C9",
-    badgeClass: "bg-[#E1E7F6] text-[#0D2565]",
+    badgeClass: "bg-[#E1E7F6] text-[#0E1426]",
   },
   {
     name: "Growth / Unlisted Assets",
@@ -78,7 +78,7 @@ export function FeaturesSection() {
       <div className="mx-auto max-w-[1140px] px-4 py-16 sm:px-6 sm:py-22 lg:px-8 lg:py-24">
         <EditorialReveal className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div className="max-w-[640px]">
-            <span className="inline-flex items-center rounded-full bg-[#E1E7F6] px-3 py-1 text-[11.5px] font-bold tracking-[0.08em] text-[#0D2565] uppercase">
+            <span className="inline-flex items-center rounded-full bg-[#E1E7F6] px-3 py-1 text-[11.5px] font-bold tracking-[0.08em] text-[#0E1426] uppercase">
               Product Experience
             </span>
             <h2
@@ -100,7 +100,7 @@ export function FeaturesSection() {
             <EditorialReveal>
               <article className="flex h-full flex-col justify-between rounded-[16px] border border-[#E2E8F0] bg-white p-6 shadow-[0_1px_2px_rgba(10,26,51,0.05),0_6px_20px_rgba(10,26,51,0.06)]">
                 <div>
-                  <span className="text-[11px] font-bold tracking-[0.1em] text-[#0D2565] uppercase">
+                  <span className="text-[11px] font-bold tracking-[0.1em] text-[#0E1426] uppercase">
                     {PRODUCT_FEATURES[0].eyebrow}
                   </span>
                   <h3 className="mt-2 text-[20px] font-bold tracking-[-0.015em] text-[#0E1A2C]">
@@ -139,7 +139,7 @@ export function FeaturesSection() {
                           cy="44"
                           r="34"
                           fill="none"
-                          stroke="#0D2565"
+                          stroke="#0E1426"
                           strokeWidth="10"
                           strokeDasharray="115 214"
                           transform="rotate(-90 44 44)"
@@ -226,7 +226,7 @@ export function FeaturesSection() {
                         onClick={() => setHealthMode("healthy")}
                         className={`rounded-[8px] px-2.5 py-1 transition-colors ${
                           healthMode === "healthy"
-                            ? "bg-white text-[#0D2565] shadow-xs"
+                            ? "bg-white text-[#0E1426] shadow-xs"
                             : "text-[#566680]"
                         }`}
                       >
@@ -266,7 +266,7 @@ export function FeaturesSection() {
                     </div>
 
                     <div className="flex h-[14px] overflow-hidden rounded-[8px] bg-[#D9E2EE]">
-                      <div className="h-full w-[58%] bg-[#0D2565]" />
+                      <div className="h-full w-[58%] bg-[#0E1426]" />
                       <div className="h-full w-[22%] bg-[#D9930D]" />
                       <div className="h-full w-[20%] bg-[#B3261E]" />
                     </div>
@@ -288,7 +288,7 @@ export function FeaturesSection() {
             <EditorialReveal>
               <article className="flex h-full flex-col justify-between rounded-[16px] border border-[#E2E8F0] bg-white p-6 shadow-[0_1px_2px_rgba(10,26,51,0.05),0_6px_20px_rgba(10,26,51,0.06)]">
                 <div>
-                  <span className="text-[11px] font-bold tracking-[0.1em] text-[#0D2565] uppercase">
+                  <span className="text-[11px] font-bold tracking-[0.1em] text-[#0E1426] uppercase">
                     {PRODUCT_FEATURES[2].eyebrow}
                   </span>
                   <h3 className="mt-2 text-[20px] font-bold tracking-[-0.015em] text-[#0E1A2C]">
@@ -312,10 +312,10 @@ export function FeaturesSection() {
                     </span>
                   </div>
                   <div className="rounded-[14px] border border-[#DCE4F2] bg-[#EFF2FA] p-4">
-                    <span className="text-[11.5px] font-semibold text-[#0D2565]">
-                      NGN Capacity
+                    <span className="text-[11.5px] font-semibold text-[#0E1426]">
+                      Credit Capacity
                     </span>
-                    <p className="mt-1.5 text-[16px] font-extrabold text-[#0D2565]">
+                    <p className="mt-1.5 text-[16px] font-extrabold text-[#0E1426]">
                       Revolving
                     </p>
                     <span className="text-[11px] text-[#566680]">
@@ -341,7 +341,7 @@ export function FeaturesSection() {
             <EditorialReveal delay={0.06}>
               <article className="flex h-full flex-col justify-between rounded-[16px] border border-[#E2E8F0] bg-white p-6 shadow-[0_1px_2px_rgba(10,26,51,0.05),0_6px_20px_rgba(10,26,51,0.06)]">
                 <div>
-                  <span className="text-[11px] font-bold tracking-[0.1em] text-[#0D2565] uppercase">
+                  <span className="text-[11px] font-bold tracking-[0.1em] text-[#0E1426] uppercase">
                     {PRODUCT_FEATURES[3].eyebrow}
                   </span>
                   <h3 className="mt-2 text-[20px] font-bold tracking-[-0.015em] text-[#0E1A2C]">
@@ -395,7 +395,7 @@ export function FeaturesSection() {
                           Status:{" "}
                           <span
                             className={`font-semibold ${
-                              cardFrozen ? "text-[#A86A00]" : "text-[#0D2565]"
+                              cardFrozen ? "text-[#A86A00]" : "text-[#0E1426]"
                             }`}
                           >
                             {cardFrozen
@@ -412,7 +412,7 @@ export function FeaturesSection() {
                       aria-pressed={cardFrozen}
                       className="inline-flex h-9 items-center gap-1.5 rounded-[10px] border border-[#D5DDE8] bg-white px-3 text-[12.5px] font-semibold text-[#0E1A2C] transition-colors hover:bg-[#EFF2FA]"
                     >
-                      <Lock className="h-3.5 w-3.5 text-[#0D2565]" aria-hidden="true" />
+                      <Lock className="h-3.5 w-3.5 text-[#0E1426]" aria-hidden="true" />
                       <span>{cardFrozen ? "Unfreeze Preview" : "Freeze Preview"}</span>
                     </button>
                   </div>
@@ -428,7 +428,7 @@ export function FeaturesSection() {
                         key={label}
                         className="flex flex-col items-center justify-center gap-1 rounded-[10px] border border-[#E2E8F0] bg-white py-2.5 text-[11.5px] font-semibold text-[#566680]"
                       >
-                        <Icon className="h-4 w-4 text-[#0D2565]" aria-hidden="true" />
+                        <Icon className="h-4 w-4 text-[#0E1426]" aria-hidden="true" />
                         <span>{label}</span>
                       </div>
                     ))}
@@ -442,7 +442,7 @@ export function FeaturesSection() {
           <EditorialReveal>
             <article className="grid grid-cols-1 items-center gap-6 rounded-[16px] border border-[#E2E8F0] bg-white p-6 shadow-[0_1px_2px_rgba(10,26,51,0.05),0_6px_20px_rgba(10,26,51,0.06)] lg:grid-cols-12 lg:p-7">
               <div className="lg:col-span-5">
-                <span className="text-[11px] font-bold tracking-[0.1em] text-[#0D2565] uppercase">
+                <span className="text-[11px] font-bold tracking-[0.1em] text-[#0E1426] uppercase">
                   {PRODUCT_FEATURES[4].eyebrow}
                 </span>
                 <h3 className="mt-2 text-[20px] font-bold tracking-[-0.015em] text-[#0E1A2C]">
@@ -459,7 +459,7 @@ export function FeaturesSection() {
                       className="flex items-center gap-2 text-[13.5px] font-medium text-[#0E1A2C]"
                     >
                       <Check
-                        className="h-4 w-4 shrink-0 text-[#0D2565]"
+                        className="h-4 w-4 shrink-0 text-[#0E1426]"
                         aria-hidden="true"
                       />
                       <span>{hl}</span>
@@ -487,7 +487,7 @@ export function FeaturesSection() {
                         <span
                           className={`inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-[12px] ${
                             tx.incoming
-                              ? "bg-[#E1E7F6] text-[#0D2565]"
+                              ? "bg-[#E1E7F6] text-[#0E1426]"
                               : "bg-[#EEF2F7] text-[#182036]"
                           }`}
                         >
@@ -509,12 +509,12 @@ export function FeaturesSection() {
                       <div className="text-right shrink-0">
                         <p
                           className={`text-[14px] font-bold tabular-nums ${
-                            tx.incoming ? "text-[#0D2565]" : "text-[#0E1A2C]"
+                            tx.incoming ? "text-[#0E1426]" : "text-[#0E1A2C]"
                           }`}
                         >
                           {tx.amount}
                         </p>
-                        <span className="inline-block rounded-full bg-[#E1E7F6] px-2 py-0.5 text-[10.5px] font-bold text-[#0D2565]">
+                        <span className="inline-block rounded-full bg-[#E1E7F6] px-2 py-0.5 text-[10.5px] font-bold text-[#0E1426]">
                           {tx.status}
                         </span>
                       </div>

@@ -53,7 +53,7 @@ export function SecuritySection() {
                     <article className="flex h-full flex-col justify-between rounded-[16px] border border-[#E2E8F0] bg-[#F3F6FA]/55 p-5 sm:p-6">
                       <div>
                         <div className="flex items-center justify-between gap-2">
-                          <span className="inline-flex h-10 w-10 items-center justify-center rounded-[12px] bg-[#E1E7F6] text-[#0D2565]">
+                          <span className="inline-flex h-10 w-10 items-center justify-center rounded-[12px] bg-[#E1E7F6] text-[#0E1426]">
                             <Icon className="h-5 w-5" aria-hidden="true" />
                           </span>
                           <span className="rounded-full bg-white px-2.5 py-0.5 text-[11px] font-bold text-[#566680] border border-[#E2E8F0]">

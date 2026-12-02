@@ -171,7 +171,7 @@ export function HeroProductPreview() {
                 </div>
                 <div className="text-right">
                   <span className="block opacity-75">Facility</span>
-                  <b className="mt-0.5 block text-[11.5px]">NGN</b>
+                  <b className="mt-0.5 block text-[11.5px]">Revolving</b>
                 </div>
               </div>
             </div>
@@ -339,7 +339,7 @@ export function HeroProductPreview() {
             aria-pressed={focusedCard === "virtual"}
             className={`rounded-[9px] px-3 py-1 transition-colors ${
               focusedCard === "virtual"
-                ? "bg-white text-[#0D2565]"
+                ? "bg-white text-[#0E1426]"
                 : "text-[#CFE0FF] hover:text-white"
             }`}
           >
@@ -351,7 +351,7 @@ export function HeroProductPreview() {
             aria-pressed={focusedCard === "physical"}
             className={`rounded-[9px] px-3 py-1 transition-colors ${
               focusedCard === "physical"
-                ? "bg-white text-[#0D2565]"
+                ? "bg-white text-[#0E1426]"
                 : "text-[#CFE0FF] hover:text-white"
             }`}
           >
@@ -392,7 +392,7 @@ export function HeroProductPreview() {
                 </span>
               </div>
               <p className="mt-2 text-[22px] font-extrabold tracking-[-0.03em] text-white sm:text-[25px]">
-                NGN Revolving Facility
+                Revolving Credit Facility
               </p>
               <p className="mt-0.5 text-[12.5px] text-white/75">
                 Calculated from assessed eligible holdings, subject to approval

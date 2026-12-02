@@ -7,8 +7,8 @@
   --navy-700: #182036;
   --navy-600: #26314f;
 
-  --brand: #0d2565;
-  --brand-hi: #1b3a8f;
+  --brand: #0e1426;
+  --brand-hi: #182036;
   --brand-bright: #1d57fe;
   --brand-sky: #5575c9;
   --brand-ice: #cfe0ff;
@@ -133,8 +133,8 @@ body {
 }
 
 .seven-hero-card {
-  background: radial-gradient(130% 120% at 100% 0%, #3a66ff 0%, rgba(29, 87, 254, 0) 52%),
-    radial-gradient(90% 80% at 0% 110%, rgba(77, 125, 255, 0.28), transparent 60%),
-    linear-gradient(165deg, #0e1a4a 0%, #070a15 78%);
-  box-shadow: 0 24px 44px -18px rgba(13, 37, 101, 0.48);
+  background: radial-gradient(130% 120% at 100% 0%, rgba(24, 32, 54, 0.75) 0%, rgba(14, 20, 38, 0) 52%),
+    radial-gradient(90% 80% at 0% 110%, rgba(24, 32, 54, 0.45), transparent 60%),
+    linear-gradient(160deg, #0e1426 0%, #070a15 100%);
+  box-shadow: 0 24px 44px -18px rgba(7, 10, 21, 0.65);
 }

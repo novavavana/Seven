@@ -27,13 +27,13 @@ export const metadata: Metadata = {
     template: "%s | SEVEN",
   },
   description:
-    "Access credit against eligible investments without having to sell your holdings. SEVEN is developing a portfolio-backed NGN revolving credit facility and card, subject to assessment, approval and collateral arrangements.",
+    "Access credit against eligible investments without having to sell your holdings. SEVEN is developing a portfolio-backed revolving credit facility and card, subject to assessment, approval and collateral arrangements.",
   applicationName: "SEVEN",
   keywords: [
     "SEVEN",
     "portfolio-backed credit",
     "revolving credit facility",
-    "NGN credit card",
+    "portfolio-backed credit card",
     "investment-backed liquidity",
     "fintech",
   ],
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "SEVEN — Your wealth. Your way.",
     description:
-      "Portfolio-backed revolving NGN credit and card under development for eligible investors.",
+      "Portfolio-backed revolving credit and card under development for eligible investors.",
   },
   robots: {
     index: true,
@@ -76,7 +76,7 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col bg-[#F3F6FA] text-[#0E1A2C] antialiased">
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-[10px] focus:bg-[#0D2565] focus:px-4 focus:py-2 focus:text-[13.5px] focus:font-semibold focus:text-white"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-[10px] focus:bg-[#0E1426] focus:px-4 focus:py-2 focus:text-[13.5px] focus:font-semibold focus:text-white"
         >
           Skip to main content
         </a>

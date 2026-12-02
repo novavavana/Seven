@@ -22,7 +22,7 @@ export const GUIDE_KEY_FACTS: GuideKeyFact[] = [
   {
     topic: "Product concept",
     explanation:
-      "Portfolio-backed NGN revolving credit facility and payment card (in development).",
+      "Portfolio-backed revolving credit facility and payment card (in development).",
   },
   {
     topic: "Starting point",

@@ -16,7 +16,7 @@ export default function PrivacyPolicyPage() {
       <main id="main-content" className="flex-1 bg-[#F3F6FA]">
         <div className="mx-auto max-w-[840px] px-4 py-14 sm:px-6 sm:py-20">
           <article className="rounded-[20px] border border-[#E2E8F0] bg-white p-7 shadow-[0_1px_2px_rgba(10,26,51,0.05),0_6px_20px_rgba(10,26,51,0.06)] sm:p-10">
-            <span className="inline-flex items-center rounded-full bg-[#E1E7F6] px-3 py-1 text-[11px] font-bold tracking-[0.08em] text-[#0D2565] uppercase">
+            <span className="inline-flex items-center rounded-full bg-[#E1E7F6] px-3 py-1 text-[11px] font-bold tracking-[0.08em] text-[#0E1426] uppercase">
               Legal Documentation
             </span>
             <h1 className="mt-4 text-[clamp(1.85rem,3.6vw,2.65rem)] font-extrabold leading-[1.12] tracking-[-0.025em] text-[#0E1A2C]">
@@ -33,7 +33,7 @@ export default function PrivacyPolicyPage() {
                   1. Scope of this Notice
                 </h2>
                 <p className="mt-2">
-                  SEVEN is currently developing a portfolio-backed NGN revolving
+                  SEVEN is currently developing a portfolio-backed revolving
                   credit solution. This public website is an informational
                   platform. It is not a customer portal, lending origination
                   application, or investment custody interface.
@@ -115,7 +115,7 @@ export default function PrivacyPolicyPage() {
             <div className="mt-10 border-t border-[#E2E8F0] pt-6">
               <Link
                 href="/"
-                className="text-[14px] font-bold text-[#0D2565] underline underline-offset-4 hover:text-[#1B3A8F]"
+                className="text-[14px] font-bold text-[#0E1426] underline underline-offset-4 hover:text-[#182036]"
               >
                 Return to SEVEN home
               </Link>

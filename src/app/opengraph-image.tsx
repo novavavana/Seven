@@ -15,7 +15,7 @@ export default function OpenGraphImage() {
           width: "100%",
           height: "100%",
           background:
-            "linear-gradient(160deg, #1B3A8F 0%, #0D2565 48%, #070A15 100%)",
+            "linear-gradient(160deg, #182036 0%, #0E1426 48%, #070A15 100%)",
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",

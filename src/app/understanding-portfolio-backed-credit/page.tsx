@@ -24,14 +24,14 @@ export default function UnderstandingCreditPage() {
           <div className="mx-auto max-w-[1140px] px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
             <Link
               href="/"
-              className="inline-flex items-center gap-2 text-[13px] font-bold text-[#0D2565] transition-colors hover:text-[#1B3A8F]"
+              className="inline-flex items-center gap-2 text-[13px] font-bold text-[#0E1426] transition-colors hover:text-[#182036]"
             >
               <ArrowLeft className="h-4 w-4" aria-hidden="true" />
               <span>Back to SEVEN Overview</span>
             </Link>
 
             <div className="mt-6 max-w-[720px]">
-              <span className="inline-flex items-center rounded-full bg-[#E1E7F6] px-3 py-1 text-[11px] font-bold tracking-[0.08em] text-[#0D2565] uppercase">
+              <span className="inline-flex items-center rounded-full bg-[#E1E7F6] px-3 py-1 text-[11px] font-bold tracking-[0.08em] text-[#0E1426] uppercase">
                 Educational Guide · Pre-Launch
               </span>
               <h1 className="mt-4 text-[clamp(2rem,4.2vw,3rem)] font-extrabold leading-[1.08] tracking-[-0.025em] text-[#0E1A2C]">
@@ -51,14 +51,14 @@ export default function UnderstandingCreditPage() {
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
             <aside aria-label="Guide table of contents" className="lg:col-span-4">
               <div className="rounded-[16px] border border-[#E2E8F0] bg-white p-6 shadow-[0_1px_2px_rgba(10,26,51,0.05),0_6px_20px_rgba(10,26,51,0.06)] lg:sticky lg:top-24">
-                <p className="text-[11.5px] font-bold tracking-[0.08em] text-[#0D2565] uppercase">
+                <p className="text-[11.5px] font-bold tracking-[0.08em] text-[#0E1426] uppercase">
                   Contents
                 </p>
                 <ol className="mt-4 divide-y divide-[#E2E8F0] border-t border-[#E2E8F0]">
                   <li className="py-2.5">
                     <a
                       href="#key-facts"
-                      className="text-[13.5px] font-semibold text-[#566680] hover:text-[#0D2565]"
+                      className="text-[13.5px] font-semibold text-[#566680] hover:text-[#0E1426]"
                     >
                       00 · Key Facts Summary
                     </a>
@@ -67,7 +67,7 @@ export default function UnderstandingCreditPage() {
                     <li key={topic.id} className="py-2.5">
                       <a
                         href={`#${topic.id}`}
-                        className="text-[13.5px] font-semibold text-[#566680] hover:text-[#0D2565]"
+                        className="text-[13.5px] font-semibold text-[#566680] hover:text-[#0E1426]"
                       >
                         {topic.number} · {topic.title}
                       </a>
@@ -76,7 +76,7 @@ export default function UnderstandingCreditPage() {
                   <li className="py-2.5">
                     <a
                       href="#connection-vs-pledge"
-                      className="text-[13.5px] font-semibold text-[#566680] hover:text-[#0D2565]"
+                      className="text-[13.5px] font-semibold text-[#566680] hover:text-[#0E1426]"
                     >
                       07 · Connection vs. Pledge
                     </a>
@@ -99,7 +99,7 @@ export default function UnderstandingCreditPage() {
                       key={fact.topic}
                       className="grid grid-cols-1 gap-1.5 py-3.5 sm:grid-cols-12 sm:gap-4"
                     >
-                      <dt className="text-[12.5px] font-bold text-[#0D2565] uppercase sm:col-span-4">
+                      <dt className="text-[12.5px] font-bold text-[#0E1426] uppercase sm:col-span-4">
                         {fact.topic}
                       </dt>
                       <dd className="text-[14.5px] leading-[1.6] text-[#566680] sm:col-span-8">
@@ -117,7 +117,7 @@ export default function UnderstandingCreditPage() {
                     id={topic.id}
                     className="rounded-[16px] border border-[#E2E8F0] bg-white p-6 shadow-[0_1px_2px_rgba(10,26,51,0.05),0_6px_20px_rgba(10,26,51,0.06)]"
                   >
-                    <span className="text-[11px] font-bold tracking-[0.08em] text-[#0D2565] uppercase">
+                    <span className="text-[11px] font-bold tracking-[0.08em] text-[#0E1426] uppercase">
                       Topic {topic.number} · {topic.summary}
                     </span>
                     <h2 className="mt-2 text-[22px] font-bold text-[#0E1A2C]">
@@ -152,7 +152,7 @@ export default function UnderstandingCreditPage() {
                       <div className="text-[14px] text-[#566680] sm:col-span-4">
                         {row.left}
                       </div>
-                      <div className="text-[14px] font-medium text-[#0D2565] sm:col-span-5">
+                      <div className="text-[14px] font-medium text-[#0E1426] sm:col-span-5">
                         {row.right}
                       </div>
                     </div>
@@ -160,7 +160,7 @@ export default function UnderstandingCreditPage() {
                 </div>
               </section>
 
-              <div className="rounded-[20px] bg-[linear-gradient(160deg,#0E1A4A_0%,#070A15_100%)] p-7 text-white">
+              <div className="rounded-[20px] bg-[linear-gradient(160deg,#0E1426_0%,#070A15_100%)] p-7 text-white">
                 <h2 className="text-[22px] font-extrabold text-white">
                   Interested in early access?
                 </h2>
@@ -170,7 +170,7 @@ export default function UnderstandingCreditPage() {
                 </p>
                 <Link
                   href="/#waitlist"
-                  className="mt-5 inline-flex h-11 items-center gap-2 rounded-[12px] bg-white px-5 text-[14px] font-bold text-[#0D2565] hover:bg-[#EFF2FA]"
+                  className="mt-5 inline-flex h-11 items-center gap-2 rounded-[12px] bg-white px-5 text-[14px] font-bold text-[#0E1426] hover:bg-[#EFF2FA]"
                 >
                   <span>Join the Waitlist</span>
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />

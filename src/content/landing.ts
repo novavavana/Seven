@@ -39,18 +39,18 @@ export const NAV_ITEMS: NavItem[] = [
 ];
 
 export const HERO_CONTENT = {
-  eyebrow: "Portfolio-Backed Revolving Credit · Pre-Launch",
+  eyebrow: "Portfolio backed revolving credit card",
   headlineStart: "Your wealth.",
   headlineAccent: "Your way.",
   supportingCopy:
     "Access credit against eligible investments without having to sell your holdings.",
   subCopy:
-    "SEVEN is developing a portfolio-backed NGN revolving credit facility and card, subject to asset eligibility, credit approval and confirmed partner collateral arrangements.",
+    "SEVEN is developing a portfolio-backed revolving credit facility and card, subject to asset eligibility, credit approval and confirmed partner collateral arrangements.",
   primaryCta: "Get Started",
   secondaryCta: "See How It Works",
   pills: [
     "Virtual + physical card concept",
-    "Portfolio-backed NGN facility",
+    "Portfolio-backed credit facility",
     "Keep investments working",
   ],
 } as const;
@@ -107,9 +107,9 @@ export const PRODUCT_FEATURES: ProductFeature[] = [
   {
     id: "credit-availability",
     eyebrow: "CREDIT AVAILABILITY",
-    title: "Revolving NGN credit tied to approved capacity",
+    title: "Revolving credit tied to approved capacity",
     description:
-      "View available credit, utilised balances and repayment status in clear NGN figures once an approved facility is active.",
+      "View available credit, utilised balances and repayment status in clear figures once an approved facility is active.",
     highlights: [
       "Circular utilisation & limit overview",
       "Draw and repay within confirmed limits",
@@ -121,7 +121,7 @@ export const PRODUCT_FEATURES: ProductFeature[] = [
     eyebrow: "CARD MANAGEMENT",
     title: "Virtual and physical SEVEN cards with instant controls",
     description:
-      "Designed to pair your approved NGN revolving facility with virtual and physical card controls, including card freeze states and spending visibility.",
+      "Designed to pair your approved revolving facility with virtual and physical card controls, including card freeze states and spending visibility.",
     highlights: [
       "Black virtual & gold physical card experience",
       "Instant freeze / unfreeze controls",
@@ -178,7 +178,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: "what-is-pbc",
     question: "What is portfolio-backed credit?",
     answer:
-      "Portfolio-backed credit is a revolving credit facility supported by qualifying investment holdings rather than requiring you to sell those investments for cash. SEVEN is developing an NGN revolving facility and payment card built around this model, subject to eligibility review, approval and partner collateral arrangements.",
+      "Portfolio-backed credit is a revolving credit facility supported by qualifying investment holdings rather than requiring you to sell those investments for cash. SEVEN is developing a revolving facility and payment card built around this model, subject to eligibility review, approval and partner collateral arrangements.",
   },
   {
     id: "sell-investments",
@@ -213,7 +213,7 @@ export const FAQ_ITEMS: FaqItem[] = [
 ];
 
 export const WAITLIST_INTEREST_OPTIONS = [
-  "Portfolio-backed revolving credit (NGN)",
+  "Portfolio-backed revolving credit",
   "SEVEN payment card updates",
   "General product updates",
   "Institutional / advisory interest",

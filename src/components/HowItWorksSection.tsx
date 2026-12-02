@@ -18,7 +18,7 @@ export function HowItWorksSection() {
     >
       <div className="mx-auto max-w-[1140px] px-4 py-16 sm:px-6 sm:py-22 lg:px-8 lg:py-24">
         <EditorialReveal className="max-w-[660px]">
-          <span className="inline-flex items-center rounded-full bg-[#EFF2FA] px-3 py-1 text-[11.5px] font-bold tracking-[0.08em] text-[#0D2565] uppercase">
+          <span className="inline-flex items-center rounded-full bg-[#EFF2FA] px-3 py-1 text-[11.5px] font-bold tracking-[0.08em] text-[#0E1426] uppercase">
             How It Works
           </span>
           <h2
@@ -63,7 +63,7 @@ export function HowItWorksSection() {
                 <div className="flex items-center justify-between">
                   <span
                     className={`inline-flex h-8 w-8 items-center justify-center rounded-full text-[13px] font-extrabold text-white ${
-                      idx === 1 ? "bg-[#D9930D]" : "bg-[#0D2565]"
+                      idx === 1 ? "bg-[#D9930D]" : "bg-[#0E1426]"
                     }`}
                   >
                     {item.step}
@@ -81,7 +81,7 @@ export function HowItWorksSection() {
                 </p>
               </div>
 
-              <p className="mt-5 border-t border-[#E2E8F0] pt-3.5 text-[12.5px] font-semibold text-[#0D2565]">
+              <p className="mt-5 border-t border-[#E2E8F0] pt-3.5 text-[12.5px] font-semibold text-[#0E1426]">
                 {item.note}
               </p>
             </motion.article>
@@ -92,7 +92,7 @@ export function HowItWorksSection() {
         <EditorialReveal delay={0.12} className="mt-8">
           <div className="flex items-start gap-3 rounded-[12px] border border-[#DCE4F2] bg-[#EEF3F9] px-4 py-3.5 text-[13.5px] leading-[1.6] text-[#182036]">
             <Info
-              className="mt-0.5 h-[18px] w-[18px] shrink-0 text-[#0D2565]"
+              className="mt-0.5 h-[18px] w-[18px] shrink-0 text-[#0E1426]"
               aria-hidden="true"
             />
             <p className="m-0">

@@ -27,32 +27,28 @@ export function HeroSection() {
     <section
       id="top"
       aria-labelledby="hero-heading"
-      className="relative overflow-hidden bg-[linear-gradient(165deg,#1B3A8F_0%,#0D2565_44%,#070A15_100%)] text-white"
+      className="relative overflow-hidden bg-[linear-gradient(160deg,#0E1426_0%,#070A15_100%)] text-white"
     >
-      {/* Restrained Demo-style ambient navy/cobalt glows */}
+      {/* Restrained Demo-style ambient navy glows */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-32 -right-32 h-[440px] w-[440px] rounded-full bg-[radial-gradient(circle,rgba(58,102,255,0.38),transparent_65%)]"
+        className="pointer-events-none absolute -top-32 -right-32 h-[440px] w-[440px] rounded-full bg-[radial-gradient(circle,rgba(24,32,54,0.65),transparent_65%)]"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -bottom-32 -left-32 h-[340px] w-[340px] rounded-full bg-[radial-gradient(circle,rgba(85,117,201,0.22),transparent_65%)]"
+        className="pointer-events-none absolute -bottom-32 -left-32 h-[340px] w-[340px] rounded-full bg-[radial-gradient(circle,rgba(14,20,38,0.45),transparent_65%)]"
       />
 
       <div className="relative z-10 mx-auto max-w-[1140px] px-4 pt-12 pb-16 sm:px-6 sm:pt-16 sm:pb-20 lg:px-8 lg:pt-20 lg:pb-24">
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-10">
           {/* Left Column: Proposition & CTAs */}
           <div className="lg:col-span-6">
-            <motion.div
+            <motion.p
               {...fadeUp(0.02)}
-              className="seven-reveal inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3.5 py-1.5 text-[11.5px] font-bold tracking-[0.08em] text-[#CFE0FF] uppercase backdrop-blur-[6px]"
+              className="seven-reveal text-[12px] font-bold tracking-[0.08em] text-[#CFE0FF] uppercase"
             >
-              <span
-                aria-hidden="true"
-                className="h-2 w-2 rounded-full bg-[#D9930D]"
-              />
-              <span>{HERO_CONTENT.eyebrow}</span>
-            </motion.div>
+              {HERO_CONTENT.eyebrow}
+            </motion.p>
 
             <motion.h1
               {...fadeUp(0.08)}
@@ -86,7 +82,7 @@ export function HeroSection() {
             >
               <a
                 href="#waitlist"
-                className="inline-flex h-12 items-center justify-center gap-2 rounded-[14px] bg-white px-6 text-[14.5px] font-bold text-[#0D2565] shadow-[0_12px_28px_-10px_rgba(0,0,0,0.45)] transition-transform duration-150 hover:bg-[#EFF2FA] active:translate-y-px"
+                className="inline-flex h-12 items-center justify-center gap-2 rounded-[14px] bg-white px-6 text-[14.5px] font-bold text-[#0E1426] shadow-[0_12px_28px_-10px_rgba(0,0,0,0.45)] transition-transform duration-150 hover:bg-[#EFF2FA] active:translate-y-px"
               >
                 <span>{HERO_CONTENT.primaryCta}</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
