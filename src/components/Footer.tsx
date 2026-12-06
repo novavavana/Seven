@@ -51,6 +51,14 @@ export function Footer() {
             </p>
             <ul className="mt-4 space-y-2.5">
               <li>
+                <a
+                  href="mailto:support@getseven.net"
+                  className="text-[14px] text-[#C6D4E6] transition-colors hover:text-white"
+                >
+                  support@getseven.net
+                </a>
+              </li>
+              <li>
                 <Link
                   href="/#waitlist"
                   className="text-[14px] text-[#C6D4E6] transition-colors hover:text-white"
@@ -67,10 +75,6 @@ export function Footer() {
                 </Link>
               </li>
             </ul>
-            <p className="mt-4 text-[12.5px] leading-[1.6] text-[#7F8DA8]">
-              Direct company email and support channels will be published
-              alongside launch availability.
-            </p>
           </div>
 
           <div className="lg:col-span-2">
