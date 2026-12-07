@@ -43,6 +43,16 @@ export function checkSubmissionRateLimit(
   return true;
 }
 
+const DEFAULT_GOOGLE_WAITLIST_FORM_URL =
+  "https://docs.google.com/forms/d/e/1FAIpQLSeFt1ZEAUiGglPJ60FPO16V_vF44JovC18k3o2uAT14pM_QUg/formResponse";
+
+const GOOGLE_WAITLIST_ENTRIES = {
+  fullName: "entry.1732821223",
+  email: "entry.1159037888",
+  phone: "entry.2130287939",
+  interestArea: "entry.297158330",
+} as const;
+
 export function isPersistenceConfigured(): boolean {
   const hasSupabase = Boolean(
     process.env.SUPABASE_URL?.trim() &&
@@ -50,6 +60,30 @@ export function isPersistenceConfigured(): boolean {
   );
   const hasWebhook = Boolean(process.env.SUBMISSIONS_WEBHOOK_URL?.trim());
   return hasSupabase || hasWebhook;
+}
+
+async function postToGoogleWaitlistForm(
+  data: WaitlistValidated
+): Promise<Response> {
+  const formUrl =
+    process.env.GOOGLE_WAITLIST_FORM_URL?.trim() ||
+    DEFAULT_GOOGLE_WAITLIST_FORM_URL;
+
+  const body = new URLSearchParams({
+    [GOOGLE_WAITLIST_ENTRIES.fullName]: data.fullName,
+    [GOOGLE_WAITLIST_ENTRIES.email]: data.email,
+    [GOOGLE_WAITLIST_ENTRIES.phone]: data.phone || "",
+    [GOOGLE_WAITLIST_ENTRIES.interestArea]: data.interestArea || "",
+  });
+
+  return fetch(formUrl, {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/x-www-form-urlencoded",
+    },
+    body: body.toString(),
+    cache: "no-store",
+  });
 }
 
 async function postToSupabase(
@@ -97,16 +131,6 @@ async function postToWebhook(
 export async function persistWaitlistSubmission(
   data: WaitlistValidated
 ): Promise<SubmissionResult> {
-  if (!isPersistenceConfigured()) {
-    return {
-      ok: false,
-      status: 503,
-      code: "PERSISTENCE_NOT_CONFIGURED",
-      message:
-        "Your details passed validation, but waitlist database persistence is not yet configured in this environment. No submission was saved.",
-    };
-  }
-
   const record = {
     full_name: data.fullName,
     email: data.email,
@@ -160,17 +184,37 @@ export async function persistWaitlistSubmission(
     };
   }
 
-  const webhookRes = await postToWebhook("waitlist", record);
-  if (webhookRes.status === 409) {
+  if (process.env.SUBMISSIONS_WEBHOOK_URL?.trim()) {
+    const webhookRes = await postToWebhook("waitlist", record);
+    if (webhookRes.status === 409) {
+      return {
+        ok: false,
+        status: 409,
+        code: "DUPLICATE_EMAIL",
+        message:
+          "This email address is already registered on the SEVEN waitlist.",
+      };
+    }
+    if (!webhookRes.ok) {
+      return {
+        ok: false,
+        status: 502,
+        code: "UPSTREAM_ERROR",
+        message:
+          "We could not complete your waitlist registration right now. Please try again shortly.",
+      };
+    }
+
     return {
-      ok: false,
-      status: 409,
-      code: "DUPLICATE_EMAIL",
+      ok: true,
+      status: 201,
       message:
-        "This email address is already registered on the SEVEN waitlist.",
+        "You have been added to the SEVEN waitlist. We will share updates as development milestones are reached.",
     };
   }
-  if (!webhookRes.ok) {
+
+  const googleRes = await postToGoogleWaitlistForm(data);
+  if (!googleRes.ok || googleRes.url.includes("accounts.google.com")) {
     return {
       ok: false,
       status: 502,
