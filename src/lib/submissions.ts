@@ -53,6 +53,17 @@ const GOOGLE_WAITLIST_ENTRIES = {
   interestArea: "entry.297158330",
 } as const;
 
+const DEFAULT_GOOGLE_PARTNERSHIP_FORM_URL =
+  "https://docs.google.com/forms/d/e/1FAIpQLScZnDUUw-MMHb0k-wgq2lFNV9f_2hilcEE8SMJK1JSo7Uj5GA/formResponse";
+
+const GOOGLE_PARTNERSHIP_ENTRIES = {
+  organisationName: "entry.1449471521",
+  contactName: "entry.1656453107",
+  businessEmail: "entry.763892585",
+  category: "entry.1752511327",
+  message: "entry.337310882",
+} as const;
+
 export function isPersistenceConfigured(): boolean {
   const hasSupabase = Boolean(
     process.env.SUPABASE_URL?.trim() &&
@@ -62,19 +73,11 @@ export function isPersistenceConfigured(): boolean {
   return hasSupabase || hasWebhook;
 }
 
-async function postToGoogleWaitlistForm(
-  data: WaitlistValidated
+async function postToGoogleForm(
+  formUrl: string,
+  fields: Record<string, string>
 ): Promise<Response> {
-  const formUrl =
-    process.env.GOOGLE_WAITLIST_FORM_URL?.trim() ||
-    DEFAULT_GOOGLE_WAITLIST_FORM_URL;
-
-  const body = new URLSearchParams({
-    [GOOGLE_WAITLIST_ENTRIES.fullName]: data.fullName,
-    [GOOGLE_WAITLIST_ENTRIES.email]: data.email,
-    [GOOGLE_WAITLIST_ENTRIES.phone]: data.phone || "",
-    [GOOGLE_WAITLIST_ENTRIES.interestArea]: data.interestArea || "",
-  });
+  const body = new URLSearchParams(fields);
 
   return fetch(formUrl, {
     method: "POST",
@@ -83,6 +86,37 @@ async function postToGoogleWaitlistForm(
     },
     body: body.toString(),
     cache: "no-store",
+  });
+}
+
+async function postToGoogleWaitlistForm(
+  data: WaitlistValidated
+): Promise<Response> {
+  const formUrl =
+    process.env.GOOGLE_WAITLIST_FORM_URL?.trim() ||
+    DEFAULT_GOOGLE_WAITLIST_FORM_URL;
+
+  return postToGoogleForm(formUrl, {
+    [GOOGLE_WAITLIST_ENTRIES.fullName]: data.fullName,
+    [GOOGLE_WAITLIST_ENTRIES.email]: data.email,
+    [GOOGLE_WAITLIST_ENTRIES.phone]: data.phone || "",
+    [GOOGLE_WAITLIST_ENTRIES.interestArea]: data.interestArea || "",
+  });
+}
+
+async function postToGooglePartnershipForm(
+  data: PartnershipValidated
+): Promise<Response> {
+  const formUrl =
+    process.env.GOOGLE_PARTNERSHIP_FORM_URL?.trim() ||
+    DEFAULT_GOOGLE_PARTNERSHIP_FORM_URL;
+
+  return postToGoogleForm(formUrl, {
+    [GOOGLE_PARTNERSHIP_ENTRIES.organisationName]: data.organisationName,
+    [GOOGLE_PARTNERSHIP_ENTRIES.contactName]: data.contactName,
+    [GOOGLE_PARTNERSHIP_ENTRIES.businessEmail]: data.businessEmail,
+    [GOOGLE_PARTNERSHIP_ENTRIES.category]: data.category,
+    [GOOGLE_PARTNERSHIP_ENTRIES.message]: data.message,
   });
 }
 
@@ -235,16 +269,6 @@ export async function persistWaitlistSubmission(
 export async function persistPartnershipEnquiry(
   data: PartnershipValidated
 ): Promise<SubmissionResult> {
-  if (!isPersistenceConfigured()) {
-    return {
-      ok: false,
-      status: 503,
-      code: "PERSISTENCE_NOT_CONFIGURED",
-      message:
-        "Your enquiry passed validation, but backend storage is not yet configured in this environment. No enquiry was saved.",
-    };
-  }
-
   const record = {
     organisation_name: data.organisationName,
     contact_name: data.contactName,
@@ -278,8 +302,28 @@ export async function persistPartnershipEnquiry(
     };
   }
 
-  const webhookRes = await postToWebhook("partnership", record);
-  if (!webhookRes.ok) {
+  if (process.env.SUBMISSIONS_WEBHOOK_URL?.trim()) {
+    const webhookRes = await postToWebhook("partnership", record);
+    if (!webhookRes.ok) {
+      return {
+        ok: false,
+        status: 502,
+        code: "UPSTREAM_ERROR",
+        message:
+          "We could not submit your partnership enquiry right now. Please try again shortly.",
+      };
+    }
+
+    return {
+      ok: true,
+      status: 201,
+      message:
+        "Thank you. Your partnership enquiry has been recorded for review by the SEVEN team.",
+    };
+  }
+
+  const googleRes = await postToGooglePartnershipForm(data);
+  if (!googleRes.ok || googleRes.url.includes("accounts.google.com")) {
     return {
       ok: false,
       status: 502,
